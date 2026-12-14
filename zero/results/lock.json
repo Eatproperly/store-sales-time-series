@@ -1,0 +1,23 @@
+{
+  "weights": [
+    0.5,
+    0.3,
+    0.2
+  ],
+  "selection": [
+    "2016-08-15",
+    "2017-04-15",
+    "2017-06-14",
+    "2017-07-14"
+  ],
+  "regression": "2017-07-30",
+  "extra": [
+    "2016-10-15",
+    "2017-02-06",
+    "2017-05-19",
+    "2017-03-15"
+  ],
+  "submission": "2017-08-15",
+  "event": "separate exploratory candidate",
+  "rank_metric": "pooled RMSLE"
+}
