@@ -1,0 +1,39 @@
+{
+  "v1_max_log_difference": 4.982498372219091e-10,
+  "changed_promo_cells": 616,
+  "test_rows": 28512,
+  "v2": {
+    "max_log_difference": 4.965203500087445e-10,
+    "changed_days": 16,
+    "changed_rows": 28512,
+    "sha256": "d3b63a380727547991165f92aaf9c4490953298c22dc7d1a232707965167cf85"
+  },
+  "day1": {
+    "max_log_difference": 4.865617873883732e-10,
+    "changed_days": 1,
+    "changed_rows": 648,
+    "sha256": "d0632410be312c9891402629de4cdc6704c67cba0d26c70da88767d55fea437a"
+  },
+  "old_user_reported_score": 0.41543,
+  "old_sha256": "8039a03edfb8017c1279825afcb86dedd8bca58f5729cf6d291a966de5203078",
+  "online_score_v2": null,
+  "online_score_day1": null,
+  "future_checks": 45,
+  "nonoverlapping_windows": 14,
+  "unique_historical_rows": 399168,
+  "origin_evaluations": 16,
+  "promo_extremes": [
+    {
+      "split": "train",
+      "peak_total": 26861.0,
+      "peak_floor": 152.0,
+      "peak_all_stores": 11
+    },
+    {
+      "split": "test",
+      "peak_total": 30539.0,
+      "peak_floor": 371.0,
+      "peak_all_stores": 18
+    }
+  ]
+}

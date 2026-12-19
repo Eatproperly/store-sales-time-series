@@ -1,0 +1,12 @@
+{
+  "id_and_promo_matches": 28512,
+  "future_outcome_perturbations": 30,
+  "nn_reload_max_log_diff": 0.0,
+  "tree_reload_max_log_diff": 0.0,
+  "event_triggered_test_pairs": 0,
+  "submission_max_log_diff": 4.982498372219091e-10,
+  "rescored_windows": 9,
+  "matched_labels": 256608,
+  "kaggle_score": null,
+  "changed_submissions": 28503
+}
