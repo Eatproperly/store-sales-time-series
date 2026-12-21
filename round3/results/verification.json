@@ -1,0 +1,35 @@
+{
+  "rows": 28512,
+  "changed_rows": 26565,
+  "first_day_changed": 0,
+  "days_changed": 15,
+  "protected_rows": 1947,
+  "largest_log_replay_error": 4.992069622261619e-10,
+  "v3_sha256": "70e8a623f652565b31b85ad70939ae17ecbb5619a8b7596d05af7e5a1160f8e1",
+  "v2_sha256": "d3b63a380727547991165f92aaf9c4490953298c22dc7d1a232707965167cf85",
+  "bitwise_identical": true,
+  "unique_days": 296,
+  "unique_rows": 527472,
+  "new_rows": 128304,
+  "cutoff_windows": 20,
+  "horizons_rebuilt": 320,
+  "early_weights_check": {
+    "window_count_for_weights": 11,
+    "weights": [
+      0.2,
+      0.3,
+      0.1,
+      0.25
+    ],
+    "v2": 0.3832688503594481,
+    "v3": 0.3817891519989221,
+    "days": 72,
+    "days_won": 58
+  },
+  "kaggle_user_reported": {
+    "v1": 0.41543,
+    "day1": 0.37749,
+    "v2": 0.37538
+  },
+  "kaggle_v3": null
+}

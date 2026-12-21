@@ -1,0 +1,23 @@
+{
+  "rows": 28512,
+  "first_day_changed": 0,
+  "protected": 1947,
+  "changes": 26565,
+  "days_changed": 15,
+  "max_log_error": 4.981530938620582e-10,
+  "sha256": "a6c6e52b63ea5393ab29f64090421997705e762473e752a5f52ab2d0ad6eef43",
+  "v3_sha256": "70e8a623f652565b31b85ad70939ae17ecbb5619a8b7596d05af7e5a1160f8e1",
+  "bitwise_equal": true,
+  "unique_days": 385,
+  "unique_rows": 686070,
+  "windows": 26,
+  "perturbed_horizons": 432,
+  "perturbed_origins": 27,
+  "reported_kaggle": {
+    "v1": 0.41543,
+    "day1": 0.37749,
+    "v2": 0.37538,
+    "v3": 0.37361
+  },
+  "kaggle_v4": null
+}
